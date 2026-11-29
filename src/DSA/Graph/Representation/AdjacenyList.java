@@ -1,4 +1,4 @@
-package DSA.Graph;
+package DSA.Graph.Representation;
 
 import java.util.ArrayList;
 
