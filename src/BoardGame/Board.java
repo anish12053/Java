@@ -13,7 +13,6 @@ public class Board {
     }
 
     public void placeSymbol(Character s, int r, int c){
-        if(!isValidMove(board,r,c)) return;
         board[r][c] = s;
     }
 
